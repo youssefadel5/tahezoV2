@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "599673426162",
+    "project_id": "wedding-26b53",
+    "storage_bucket": "wedding-26b53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599673426162:android:be17ba1be5675d3617c06b",
+        "android_client_info": {
+          "package_name": "com.example.tahezo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYC1ZOSc2orUIv1I7USCvksp_9DLziEx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599673426162:android:cc0deb06f1988b7e17c06b",
+        "android_client_info": {
+          "package_name": "com.wedding.tahezo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYC1ZOSc2orUIv1I7USCvksp_9DLziEx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

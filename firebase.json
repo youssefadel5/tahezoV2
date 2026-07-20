@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "wedding-26b53",
+          "appId": "1:599673426162:android:be17ba1be5675d3617c06b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "wedding-26b53",
+          "configurations": {
+            "android": "1:599673426162:android:be17ba1be5675d3617c06b",
+            "ios": "1:599673426162:ios:41b3494ffb04492417c06b",
+            "macos": "1:599673426162:ios:41b3494ffb04492417c06b",
+            "web": "1:599673426162:web:c379ea316d880cbb17c06b",
+            "windows": "1:599673426162:web:b69730e9bb7b6ff617c06b"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
